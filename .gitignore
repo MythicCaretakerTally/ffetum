@@ -1,0 +1,46 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.err
+*.orig
+macs.db
+*.bak
+features.csv
+ml/artifacts/
+venv/
+.pytest_cache/
+.heartbeat_state.json
+node_modules/
+dist/
+.backtest_cache/
+# research data artifacts
+*.pyc
+
+# Local env overrides
+.env.local
+
+# macOS metadata
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# pytest cache
+.pytest_cache/
+__pycache__/
+
+# Editor artifacts
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build / dist artifacts
+dist/
+build/
+*.egg-info/
